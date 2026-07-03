@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fantasy Football Analytics Dashboard</title>
+  <!-- Redirect to the live Shiny app. This page exists only to give a short,
+       stable resume-friendly URL (jndeweese.github.io/ff-analytics) that forwards
+       to the app; update the URL in ONE place here if the app ever moves. -->
+  <meta http-equiv="refresh" content="0; url=https://joseph-n-deweese.shinyapps.io/fantasy-football-analytics-public/">
+  <link rel="canonical" href="https://joseph-n-deweese.shinyapps.io/fantasy-football-analytics-public/">
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center;
+           justify-content: center; background: #15314B; color: #eef1f4;
+           font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .card { text-align: center; padding: 2rem 2.5rem; }
+    h1 { font-size: 1.25rem; font-weight: 600; margin: 0 0 .5rem; }
+    p  { margin: .4rem 0; color: #b9c4d0; }
+    a  { color: #56B4E9; }
+    .spin { width: 22px; height: 22px; margin: 0 auto 1rem; border: 3px solid #3a5169;
+            border-top-color: #56B4E9; border-radius: 50%; animation: s 0.8s linear infinite; }
+    @keyframes s { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="spin"></div>
+    <h1>Fantasy Football Analytics</h1>
+    <p>Opening the dashboard…</p>
+    <p>If it doesn't load automatically,
+       <a href="https://joseph-n-deweese.shinyapps.io/fantasy-football-analytics-public/">click here</a>.</p>
+  </div>
+  <script>
+    // Belt-and-suspenders: replace() so this page isn't left in the back-button history.
+    window.location.replace("https://joseph-n-deweese.shinyapps.io/fantasy-football-analytics-public/");
+  </script>
+</body>
+</html>
